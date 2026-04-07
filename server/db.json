@@ -1,0 +1,306 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "login": "admin",
+      "password": "admin1",
+      "role": "admin",
+      "name": "admin",
+      "surname": "adminov",
+      "patronymic": "adminovich",
+      "telephone": "+375 (33) 234-51-55",
+      "email": "admin@gmail.com",
+      "date of birth": "20.04.1999"
+    },
+    {
+      "id": "2",
+      "login": "user",
+      "password": "user",
+      "role": "user",
+      "name": "sss",
+      "surname": "sss",
+      "patronymic": "sssp",
+      "telephone": "+375 (33) 234-51-55",
+      "email": "user@gmail.com",
+      "date of birth": "22.04.2004"
+    },
+    {
+      "id": "3",
+      "login": "baad",
+      "password": "123Ad-12",
+      "name": "dfg",
+      "surname": "dfg",
+      "telephone": "+375 (33) 613-76-41",
+      "email": "asdsad@gmail.com",
+      "date of birth": "22.05.2005",
+      "repeatThePassword": "123Ad-123"
+    },
+    {
+      "id": "4",
+      "role": "user",
+      "name": "Dima",
+      "surname": "Firmov",
+      "patronymic": "Ivanovich",
+      "telephone": "+375 (29) 452-55-55",
+      "email": "wer@gmai.com",
+      "date of birth": "22.05.2005",
+      "login": "dima123",
+      "password": "Dima_123",
+      "repeatThePassword": "Dima_123"
+    },
+    {
+      "id": "5",
+      "role": "user",
+      "name": "123",
+      "surname": "123",
+      "patronymic": "123",
+      "telephone": "+375 (44) 444-44-44",
+      "email": "123@gmail.com",
+      "date of birth": "12.12.2005",
+      "login": "12345",
+      "password": "1qQ!8888",
+      "repeatThePassword": "1qQ!8888"
+    },
+    {
+      "id": "6",
+      "role": "user",
+      "name": "Vasya",
+      "surname": "Vicha",
+      "patronymic": "Mikalaev",
+      "telephone": "+375 (98) 765-48-76",
+      "email": "qwerty@gmail.com",
+      "date of birth": "20.12.2004",
+      "login": "vasya",
+      "password": "1qQ!8888",
+      "repeatThePassword": "1qQ!8888"
+    },
+    {
+      "id": "7",
+      "role": "user",
+      "name": "432",
+      "surname": "543",
+      "patronymic": "543",
+      "telephone": "+375 (55) 555-55-55",
+      "email": "5345@gmail.com",
+      "date of birth": "12.12.2002",
+      "login": "qwerty",
+      "password": "1qQ!8888",
+      "repeatThePassword": "1qQ!8888"
+    },
+    {
+      "id": "8",
+      "role": "user",
+      "name": "qwe",
+      "surname": "qwe",
+      "patronymic": "qwe",
+      "telephone": "+375 (09) 876-54-32",
+      "email": "qwe@gmail.com",
+      "date of birth": "23.03.2003",
+      "login": "qwert",
+      "password": "1qQ!8888",
+      "repeatThePassword": "1qQ!8888"
+    }
+  ],
+  "carts": [
+    {
+      "id": "2",
+      "ordered": [],
+      "completed": [
+        {
+          "id": "1",
+          "dateDone": "07.08.2025 22:34"
+        },
+        {
+          "id": "1",
+          "dateDone": "07.08.2025 22:35"
+        },
+        {
+          "id": "2",
+          "dateDone": "07.08.2025 22:35"
+        },
+        {
+          "id": "3",
+          "dateDone": "07.08.2025 22:35"
+        },
+        {
+          "id": "1",
+          "dateOrdered": "11.08.2025 10:25",
+          "oldPrice": "11",
+          "dateDone": "11.08.2025 10:26"
+        },
+        {
+          "id": "2",
+          "dateOrdered": "11.08.2025 10:25",
+          "oldPrice": 15,
+          "dateDone": "13.08.2025 12:22"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "ordered": [
+        {
+          "id": "3",
+          "dateOrdered": "12.08.2025 00:08",
+          "oldPrice": 20
+        }
+      ],
+      "completed": []
+    },
+    {
+      "id": "4",
+      "ordered": [
+        {
+          "id": "1",
+          "dateOrdered": "13.08.2025 11:39",
+          "oldPrice": "13"
+        }
+      ],
+      "completed": []
+    },
+    {
+      "id": "5",
+      "ordered": [],
+      "completed": []
+    },
+    {
+      "id": "6",
+      "ordered": [],
+      "completed": [
+        {
+          "id": "10",
+          "dateOrdered": "13.08.2025 12:22",
+          "oldPrice": 15,
+          "dateDone": "13.08.2025 12:23"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "ordered": [],
+      "completed": []
+    },
+    {
+      "id": "8",
+      "ordered": [
+        {
+          "id": "3",
+          "dateOrdered": "13.08.2025 11:54",
+          "oldPrice": 20
+        },
+        {
+          "id": "1",
+          "dateOrdered": "13.08.2025 11:55",
+          "oldPrice": "13"
+        }
+      ],
+      "completed": []
+    }
+  ],
+  "services": {
+    "pasting": [
+      {
+        "id": "1",
+        "image": "washing",
+        "name": "corrosion treatment",
+        "price": "13",
+        "description": "we clean the surface, remove old coatings, and apply special anti-corrosion compounds"
+      },
+      {
+        "id": "2",
+        "image": "polishing",
+        "name": "lamination of the body",
+        "price": 15,
+        "description": "This service helps to preserve the original color and shine of the body, as well as makes car maintenance easier"
+      },
+      {
+        "id": "3",
+        "image": "cleaning",
+        "name": "body painting",
+        "price": 20,
+        "description": "Using only high-quality paints and modern technologies, we guarantee perfect coverage, resistance to fading, and durability"
+      },
+      {
+        "id": "4",
+        "image": "cleaning",
+        "name": "painting parts",
+        "price": 12,
+        "description": "It allows you to restore or change the color of individual elements of your car, such as bumpers, doors, or hoods"
+      },
+      {
+        "id": "5",
+        "image": "cleaning",
+        "name": "painting discs",
+        "price": 31,
+        "description": "We offer painting of both steel and alloy wheels using special paints that provide protection against corrosion and mechanical damage"
+      },
+      {
+        "id": "6",
+        "image": "list",
+        "name": "protective varnish",
+        "price": 15,
+        "description": "The protective varnish creates a strong barrier, protecting the car from chemicals and mechanical damage"
+      }
+    ],
+    "detailing": [
+      {
+        "id": "7",
+        "image": "polishing",
+        "name": "headlight polishing",
+        "price": 15,
+        "description": "special formulations and tools to restore the headlights to their original appearance, improving visibility on the road"
+      },
+      {
+        "id": "8",
+        "image": "polishing",
+        "name": "body polishing",
+        "price": 15,
+        "description": "We use high-quality polishing pastes and equipment to restore the car's charming shine and depth of color"
+      },
+      {
+        "id": "9",
+        "image": "cleaning",
+        "name": "ceramic coating",
+        "price": 15,
+        "description": "Applying a ceramic coating protects against chemicals and mechanical damage, and makes it easier to maintain your vehicle"
+      },
+      {
+        "id": "10",
+        "image": "list",
+        "name": "interior dry cleaning",
+        "price": 15,
+        "description": "The protective varnish creates a strong barrier, protecting the car from chemicals and mechanical damage"
+      },
+      {
+        "id": "11",
+        "image": "washing",
+        "name": "dents removal",
+        "price": 15,
+        "description": "Special technologies and tools for carefully removing dents, which allows you to preserve the original coating"
+      },
+      {
+        "id": "12",
+        "image": "washing",
+        "name": "protective film",
+        "price": 15,
+        "description": "The film forms a durable barrier that preserves the original color and shine of the body, making it easier to maintain the vehicle"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "6340",
+      "question": "What are the main steps involved in the car detailing process, and how do they affect the overall appearance and condition of the car?",
+      "answer": "The car detailing process includes several key stages, each of which plays an important role in restoring and maintaining the appearance and condition of the car."
+    },
+    {
+      "id": "13de",
+      "question": "How often is it recommended to detail a car to keep it in perfect condition, and what factors can affect the frequency of these procedures?",
+      "answer": "It is recommended to perform car detailing every 3-6 months, depending on the vehicle's usage and condition. Factors that may affect the frequency of detailing"
+    },
+    {
+      "id": "6614",
+      "question": "Some question of user"
+    }
+  ]
+}

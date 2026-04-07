@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="stylesheet" href="./contacts.css">
+    <title data-i18n="title">Contacts</title>
+</head>
+<body data-page="contacts">
+    <div id="preloader">
+        <div class="loader"></div>
+        <p class="text-demi-24-l5" data-i18n-common="preloader">Loading...</p>
+    </div>
+    <header>
+        <nav>
+            <a href="../../pages/services/services.html" class="half">
+                <p class="text-medium-30" data-i18n-common="header.menu.services">Our services</p>
+                <span></span>
+            </a>
+            <a href= "../../index.html" class="text-medium-30" data-i18n-common="header.menu.home">Home</a>
+            <a href="../../pages/gallery/gallery.html" class="text-medium-30" data-i18n-common="header.menu.gallery">Gallery of works</a>
+            <a href="../../pages/contacts/contacts.html" class="text-medium-30" data-i18n-common="header.menu.contacts">Contacts</a>
+            <a href="../../pages/FAQ/FAQ.html" class="text-medium-30" data-i18n-common="header.menu.FAQ">FAQ</a>
+            <button class="text-medium-30" data-i18n-common="header.menu.setting">Setting</button>
+            <a href="../../pages/profile/profile.html" class="text-medium-30" data-i18n-common="header.menu.profile">Profile</a>
+        </nav> 
+        <div class="burger-menu">
+            <div></div><div></div><div></div>
+        </div> 
+        <div class="menu">
+            <p class="text-demi-32-l5">Menu</p>
+            <a href="../../index.html" class="text-medium-30" data-i18n-common="header.menu.home">Home</a>
+            <a href="../../pages/services/services.html" class="text-medium-30" data-i18n-common="header.menu.services">Services</a>
+            <a href="../../pages/gallery/gallery.html" class="text-medium-30" data-i18n-common="header.menu.gallery">Gallery of works</a>
+            <a href="../../pages/contacts/contacts.html" class="text-medium-30" data-i18n-common="header.menu.contacts">Contacts</a>
+            <a href="../../pages/FAQ/FAQ.html" class="text-medium-30" data-i18n-common="header.menu.FAQ">FAQ</a>
+        </div>
+        <div class="overlay"></div>       
+    </header>
+    <main>
+        <section class="map">
+            <div class="map-text">
+                <p class="text-demi-s50-h70-l5" data-i18n="map.textUp">Professional car detailing and wrapping</p>
+                <div class="separators"></div>
+                <p class="text-medium-36" data-i18n="map.textDown">We are a team of professionals who turn your car into an ideal. We specialize in high-quality detailing and premium decal, using only proven materials and technologies</p>
+            </div>
+            <div class="map-container" style="position:relative;overflow:hidden;">
+                <a href="https://yandex.by/maps/157/minsk/house/Zk4YcwFhTUYBQFtpfXR4eXtrZg==/?ll=27.561610%2C53.898636&utm_medium=mapframe&utm_source=maps&z=15.2" style="color:#eee;font-size:12px;position:absolute;top:14px;">Улица Ленина, 15 — Яндекс Карты</a>
+                <iframe src="https://yandex.by/map-widget/v1/?ll=27.561610%2C53.898636&mode=search&ol=geo&ouri=ymapsbm1%3A%2F%2Fgeo%3Fdata%3DCgg2NjY4MjM4MRI70JHQtdC70LDRgNGD0YHRjCwg0JzRltC90YHQuiwg0LLRg9C70ZbRhtCwINCb0LXQvdGW0L3QsCwgMTUiCg3SfdxBFVqYV0I%2C&z=15.2" width="560" height="400" frameborder="1" allowfullscreen="true" style="position:relative;"></iframe>
+            </div>
+        </section>
+        <section class="contact">
+            <div class="contact-item">
+                <p class="text-demi-30-l5" data-i18n="contact.addressHeader">address</p>
+                <p class="text-demi-s24-h30-l5" data-i18n="contact.address">15 Lenin Street, Minsk, 220030,<br>Belarus</p>
+            </div>
+            <div class="contact-item">
+                <p class="text-demi-30-l5" data-i18n="contact.telephoneHeader">telephone</p>
+                <p class="text-demi-s24-h30-l5">+375 (33) 666-43-43<br>+375 (29) 666-43-43</p>
+            </div>
+            <div class="contact-item">
+                <p class="text-demi-30-l5" data-i18n="contact.hoursHeader">Working hours</p>
+                <p class="text-demi-s24-h30-l5" data-i18n="contact.hours">mn - fr : 07:00 - 23:00<br>st - sn : 08:00 - 22:00</p>
+            </div>
+        </section>  
+        <section class="question">
+            <div class="text-section">
+                <p class="text-demi-52-l5" data-i18n-common="question.header">we will answer any question</p>
+                <div class="separators"></div>
+            </div>
+            <div class="question-box">
+                <div>
+                    <input type="text" placeholder="name" data-i18n-common="question.placeholder.name">
+                    <input type="text" placeholder="phone" data-i18n-common="question.placeholder.phone">
+                </div>
+                <div>
+                    <textarea class="question-box-message" placeholder="Question about design, tuning, etc." data-i18n-common="question.placeholder.quest" id="questionText"></textarea>    
+                    <div class="question-social">
+                        <a href="" class="icon-container">
+                            <img src="../../assets/icons/telegram.svg" alt="">
+                        </a>
+                        <a href="" class="icon-container">
+                            <img src="../../assets/icons/youtube.svg" alt="">
+                        </a>
+                        <a href="" class="icon-container">
+                            <img src="../../assets/icons/vk.svg" alt="">
+                        </a>
+                    </div>
+                    <button class="half" id="sendQuestion">
+                        <p class="text-medium-30-l5" data-i18n-common="question.send">SEND</p>
+                        <span></span>
+                    </button>
+                    <div class="question-contact">
+                        <span>
+                            <img src="../../assets/icons/place.svg" alt="">
+                            <p class="text-demi-s16-l5" data-i18n-common="question.contact.place">1 Lenin Street, Minsk, Belarus, 220030</p>
+                        </span>
+                        <span>
+                            <img src="../../assets/icons/phone.svg" alt="">
+                            <p class="text-demi-s16-l5" data-i18n-common="question.contact.phone">+375 (33) 251-66-14</p>
+                        </span>
+                        <span>
+                            <img src="../../assets/icons/pochta.svg" alt="">
+                            <p class="text-demi-s16-l5" data-i18n-common="question.contact.pochta">carmusc@carmusc.ru</p>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p class="text-demi-s16-h24-l5" data-i18n-common="footer.root">2025 © Detailing Workshop. All rights reserved.</p>
+        <div class="nav">
+            <a href="../../pages/services/services.html" class="half">
+                <p class="text-medium-30" data-i18n-common="footer.menu.services">Our services</p>
+                <span></span>
+            </a>
+            <a href="../../index.html" class="text-medium-30" data-i18n-common="footer.menu.home">Home</a>
+            <a href="../../pages/gallery/gallery.html" class="text-medium-30" data-i18n-common="footer.menu.gallery">Gallery of works</a>
+            <a href="../../pages/contacts/contacts.html" class="text-medium-30" data-i18n-common="footer.menu.contacts">Contacts</a>
+            <a href="../../pages/FAQ/FAQ.html" class="text-medium-30" data-i18n-common="footer.menu.FAQ">FAQ</a>
+        </div>
+    </footer>
+    <script type="module" src="../../js/main.js"></script>
+</body>
+</html>

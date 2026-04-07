@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="stylesheet" href="./authorization.css">
+    <title data-i18n="title">Authorization</title>
+</head>
+<body data-page="authorization">
+    <div id="preloader">
+        <div class="loader"></div>
+        <p class="text-demi-24-l5" data-i18n-common="preloader">Loading...</p>
+    </div>
+    <header>
+        <nav>
+            <a href="../../pages/services/services.html" class="half">
+                <p class="text-medium-30" data-i18n-common="header.menu.services">Our services</p>
+                <span></span>
+            </a>
+            <a href= "../../index.html" class="text-medium-30" data-i18n-common="header.menu.home">Home</a>
+            <a href="../../pages/gallery/gallery.html" class="text-medium-30" data-i18n-common="header.menu.gallery">Gallery of works</a>
+            <a href="../../pages/contacts/contacts.html" class="text-medium-30" data-i18n-common="header.menu.contacts">Contacts</a>
+            <a href="../../pages/FAQ/FAQ.html" class="text-medium-30" data-i18n-common="header.menu.FAQ">FAQ</a>
+            <button class="text-medium-30" data-i18n-common="header.menu.setting">Setting</button>
+            <a href="../../pages/profile/profile.html" class="text-medium-30" data-i18n-common="header.menu.profile">Profile</a>
+        </nav> 
+        <div class="burger-menu">
+            <div></div><div></div><div></div>
+        </div>  
+        <div class="menu">
+            <p class="text-demi-32-l5">Menu</p>
+            <a href="../../index.html" class="text-medium-30" data-i18n-common="header.menu.home">Home</a>
+            <a href="../../pages/services/services.html" class="text-medium-30" data-i18n-common="header.menu.services">Services</a>
+            <a href="../../pages/gallery/gallery.html" class="text-medium-30" data-i18n-common="header.menu.gallery">Gallery of works</a>
+            <a href="../../pages/contacts/contacts.html" class="text-medium-30" data-i18n-common="header.menu.contacts">Contacts</a>
+            <a href="../../pages/FAQ/FAQ.html" class="text-medium-30" data-i18n-common="header.menu.FAQ">FAQ</a>
+        </div>
+        <div class="overlay"></div>      
+    </header>
+    <main>
+        <section class="authorization">
+            <div class="text-section">
+                <p class="text-demi-52-l5" data-i18n="header.textOur">authorization</p>
+                <div class="separators"></div>
+                <div class="input-container">
+                    <div class="form" id="login" >
+                        <input type="text" placeholder="login" data-i18n="placeholder.login">
+                        <p class="text-demi-s16-h20-l5" data-i18n="error.login">there is no such login</p>
+                    </div>
+                    <div class="form" id="password">
+                        <input type="password" placeholder="password" data-i18n="placeholder.password">
+                        <p class="text-demi-s16-h20-l5" data-i18n="error.password">invalid password</p>
+                    </div>
+                    <button class="half" id="authorization">
+                        <p class="text-demi-24-l5" data-i18n="text.auth">Authorization</p>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p class="text-demi-s16-h24-l5" data-i18n-common="footer.root">2025 © Detailing Workshop. All rights reserved.</p>
+        <div class="nav">
+            <a href="../../pages/services/services.html" class="half">
+                <p class="text-medium-30" data-i18n-common="footer.menu.services">Our services</p>
+                <span></span>
+            </a>
+            <a href="../../index.html" class="text-medium-30" data-i18n-common="footer.menu.home">Home</a>
+            <a href="../../pages/gallery/gallery.html" class="text-medium-30" data-i18n-common="footer.menu.gallery">Gallery of works</a>
+            <a href="../../pages/contacts/contacts.html" class="text-medium-30" data-i18n-common="footer.menu.contacts">Contacts</a>
+            <a href="../../pages/FAQ/FAQ.html" class="text-medium-30" data-i18n-common="footer.menu.FAQ">FAQ</a>
+        </div>
+    </footer>
+    <script type="module" src="../../js/authorization/authorization.js"></script>
+    <script type="module" src="../../js/main.js"></script>
+</body>
+</html>
